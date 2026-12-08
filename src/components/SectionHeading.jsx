@@ -1,4 +1,5 @@
 export default function SectionHeading({
+  id,
   eyebrow,
   title,
   subtitle,
@@ -13,7 +14,9 @@ export default function SectionHeading({
       {eyebrow && (
         <span className={`eyebrow ${dark ? 'eyebrow--light' : ''}`}>{eyebrow}</span>
       )}
-      <HeadingTag className="display-title section-heading__title">{title}</HeadingTag>
+      <HeadingTag id={id} className="display-title section-heading__title">
+        {title}
+      </HeadingTag>
       {subtitle && <p className="section-heading__subtitle">{subtitle}</p>}
     </div>
   );

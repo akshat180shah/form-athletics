@@ -30,7 +30,7 @@
   font-size: 0.7rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--color-muted);
+  color: var(--color-muted-on-dark);
 }
 
 .site-footer__heading {
@@ -38,7 +38,7 @@
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--color-muted);
+  color: var(--color-muted-on-dark);
   margin-bottom: 1.1rem;
 }
 
@@ -98,7 +98,7 @@
   padding-block: 1.35rem;
   border-top: 1px solid var(--color-border-dark);
   font-size: 0.82rem;
-  color: var(--color-muted);
+  color: var(--color-muted-on-dark);
 }
 
 @media (max-width: 1024px) {

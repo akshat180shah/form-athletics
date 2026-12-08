@@ -15,6 +15,7 @@ export default function ProductCard({ product, onSelect }) {
             loading="lazy"
             width="480"
             height="600"
+            style={{ objectPosition: product.imagePosition || 'center center' }}
             onError={() => setImageError(true)}
           />
         ) : (

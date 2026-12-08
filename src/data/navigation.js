@@ -10,29 +10,87 @@ export const NAV_LINKS = [
 
 export const CUSTOM_CAPABILITIES = [
   {
-    code: '01',
-    title: 'Team Colours & Palettes',
-    detail: 'Exact Pantone-matched home, away, and keeper colourways with zero dye fade.',
+    id: 'colours',
+    label: '01 / Palette',
+    title: 'Colours',
+    detail:
+      'Pantone-matched home, away, and alternate colourways with zero dye bleed across full seasons.',
   },
   {
-    code: '02',
-    title: 'Player Names & Numbers',
-    detail: 'Custom athletic typography, back numbers, and shorts numbering per squad roster.',
+    id: 'numbers',
+    label: '02 / Roster',
+    title: 'Names & Numbers',
+    detail:
+      'Custom athletic typography, squad back numbers, and matching shorts numbering per player.',
   },
   {
-    code: '03',
-    title: 'Club Crests & Logos',
-    detail: 'High-definition woven patches, silicone badges, or integrated sublimation crests.',
+    id: 'crests',
+    label: '03 / Emblem',
+    title: 'Team Logos',
+    detail:
+      'High-definition woven crests, matte silicone badges, or breathable sublimated emblems.',
   },
   {
-    code: '04',
+    id: 'sponsors',
+    label: '04 / Zoning',
     title: 'Sponsor Placements',
-    detail: 'Clean front, sleeve, and back-hem zoning proportioned across every garment size.',
+    detail:
+      'Balanced front-chest, sleeve, and back-hem layouts proportioned across every garment size.',
   },
   {
-    code: '05',
-    title: 'Bespoke Jersey Designs',
-    detail: 'Collar styles, side panels, geometric patterns, and cut-and-sew trims built to brief.',
+    id: 'designs',
+    label: '05 / Silhouette',
+    title: 'Jersey Designs',
+    detail:
+      'Custom collar profiles, raglan or set-in sleeves, geometric side panels, and knit trims.',
+  },
+];
+
+export const CUSTOM_KIT_TIERS = [
+  {
+    id: 'matchday',
+    tabLabel: 'Matchday Kits',
+    sportTag: 'Football • Basketball • Cricket',
+    headline: 'Built for 90-minute & four-quarter intensity.',
+    image: '/images/prod-away-kit.jpg',
+    imageAlt: 'Two football players in custom navy matchday jerseys conversing on the pitch',
+    imagePosition: 'center 18%',
+    specs: [
+      { key: 'Fabric Base', value: '145–165 GSM Micro-Mesh' },
+      { key: 'Print Method', value: 'Full-Garment Sublimation' },
+      { key: 'Collar Options', value: 'Crew, V-Neck, or Ribbed Polo' },
+      { key: 'Size Grading', value: 'Youth S to Adult 3XL' },
+    ],
+  },
+  {
+    id: 'training',
+    tabLabel: 'Training & Trackwear',
+    sportTag: 'Quarter-Zips • Track Pants • Warm-Ups',
+    headline: 'Cohesive travel and session layers for the whole squad.',
+    image: '/images/prod-track-pants.jpg',
+    imageAlt: 'Athletes running outdoors in coordinated black and stone training layers',
+    imagePosition: 'center 42%',
+    specs: [
+      { key: 'Fabric Base', value: '205–220 GSM 4-Way Stretch' },
+      { key: 'Branding Finish', value: 'Heat-Transfer Crest & Initials' },
+      { key: 'Hardware', value: 'Locking YKK Ankle & Pocket Zips' },
+      { key: 'Fit Profile', value: 'Articulated Athletic Taper' },
+    ],
+  },
+  {
+    id: 'sideline',
+    tabLabel: 'Sideline & Kit Bags',
+    sportTag: 'Caps • Duffel Bags • Match Socks',
+    headline: 'From tunnel arrival to away-day travel.',
+    image: '/images/locker-prep.jpg',
+    imageAlt: 'Athlete packing custom team jersey and travel bag in locker room',
+    imagePosition: 'center 35%',
+    specs: [
+      { key: 'Bag Capacity', value: '45L Ripstop with Boot Tunnel' },
+      { key: 'Headwear', value: 'Structured 6-Panel Twill' },
+      { key: 'Crest Method', value: '3D Embroidery or Woven Patch' },
+      { key: 'Squad ID', value: 'Numbered Player Tagging' },
+    ],
   },
 ];
 
@@ -59,25 +117,25 @@ export const PROCESS_STEPS = [
 
 export const BRAND_PILLARS = [
   {
-    index: '01',
+    tag: 'TEXTILES',
     title: 'Quality-first materials',
     description:
       'We build with high-breathability polyester meshes, 4-way stretch interlocks, and colourfast inks tested to survive weekly match washes.',
   },
   {
-    index: '02',
+    tag: 'IDENTITY',
     title: 'Custom team identity',
     description:
       'Every club deserves a distinct silhouette—not a generic template with a pasted badge. Layouts are balanced to your crest and colours.',
   },
   {
-    index: '03',
+    tag: 'CONSTRUCTION',
     title: 'Performance-focused construction',
     description:
       'Articulated sleeves, flatlock anti-chafe seams, and sweat-mapped ventilation zones keep players focused from whistle to full time.',
   },
   {
-    index: '04',
+    tag: 'FINISHING',
     title: 'Attention to detail',
     description:
       'Consistent typography alignment, collar recovery, and size-by-size roster verification ensure every player looks sharp on arrival.',

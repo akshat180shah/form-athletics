@@ -8,10 +8,19 @@ import Shop from './pages/Shop';
 import About from './pages/About';
 import Contact from './pages/Contact';
 
+const PAGE_TITLES = {
+  '/': 'FORM ATHLETICS — Custom Performance Teamwear',
+  '/shop': 'Shop Collection | FORM ATHLETICS',
+  '/about': 'About Us | FORM ATHLETICS',
+  '/contact': 'Start Your Order | FORM ATHLETICS',
+};
+
 function ScrollManager() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    document.title = PAGE_TITLES[pathname] || PAGE_TITLES['/'];
+
     if (hash) {
       const target = document.querySelector(hash);
       if (target) {

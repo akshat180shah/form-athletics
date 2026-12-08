@@ -11,7 +11,7 @@ A responsive, editorial-grade sportswear and custom teamwear web application bui
 - **Editorial Home Experience (`/`)**
   - Full-width matchday hero with directional scrim, condensed display typography (`Barlow Condensed`), and high-contrast CTAs
   - Asymmetric brand introduction, core featured collection (`Performance Football Jersey`, `Basketball Pro Jersey`, `Training Track Pants`, `Club Essential Cap`)
-  - Custom Teamwear personalisation showcase (`#custom-teamwear`) detailing team colours, squad numbers, club crests, sponsor zoning, and bespoke cuts
+  - Custom Teamwear editorial lookbook (`#custom-teamwear`) with interactive garment tier tabs (`Matchday Kits`, `Training & Trackwear`, `Sideline & Kit Bags`), technical fabric specs, and a 5-zone personalisation matrix
   - Architectural 3-step ordering process (`01`–`03`) and 4-pillar craft standards section
 - **Filterable Shop Collection (`/shop`)**
   - Live category filtering across `All`, `Football`, `Basketball`, `Cricket`, `Training`, and `Accessories`
