@@ -1,0 +1,474 @@
+/* ==========================================================================
+   Home Page Editorial Sections
+   ========================================================================== */
+
+/* 1. Full-Width Editorial Hero */
+.hero {
+  position: relative;
+  min-height: clamp(540px, 84vh, 840px);
+  display: flex;
+  align-items: flex-end;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(17, 24, 32, 0.92) 0%,
+    rgba(17, 24, 32, 0.65) 52%,
+    rgba(17, 24, 32, 0.25) 100%
+  ),
+  linear-gradient(
+    to top,
+    rgba(17, 24, 32, 0.9) 0%,
+    rgba(17, 24, 32, 0.15) 55%
+  );
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  align-items: flex-end;
+  gap: 2.5rem;
+}
+
+.hero__eyebrow {
+  margin-bottom: 1rem;
+}
+
+.hero__title {
+  font-size: clamp(3.3rem, 8.2vw, 6.8rem);
+  line-height: 0.9;
+  color: var(--color-white);
+  max-width: 12ch;
+}
+
+.hero__subtitle {
+  margin-top: 1.25rem;
+  max-width: 44ch;
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  color: var(--color-stone-deep);
+}
+
+.hero__actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.hero__spec-card {
+  justify-self: end;
+  width: 100%;
+  max-width: 340px;
+  padding: 1.25rem 1.35rem;
+  background-color: rgba(17, 24, 32, 0.84);
+  border: 1px solid var(--color-border-dark);
+}
+
+.hero__spec-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.45rem;
+}
+
+.hero__spec-list {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.hero__spec-meta {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-dark);
+  font-size: 0.8rem;
+  color: var(--color-muted-light);
+}
+
+/* 2. Brand Introduction (Asymmetric Light Section) */
+.brand-intro {
+  padding-block: var(--section-pad);
+  background-color: var(--color-stone);
+}
+
+.brand-intro__grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.brand-intro__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.brand-intro__body {
+  font-size: 1.02rem;
+  color: #2b343d;
+}
+
+.brand-intro__link {
+  align-self: flex-start;
+  margin-top: 0.4rem;
+}
+
+.brand-intro__visuals {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 1rem;
+  align-items: end;
+}
+
+.brand-intro__frame {
+  overflow: hidden;
+  border: 1px solid var(--color-border-light);
+  background-color: var(--color-stone-deep);
+}
+
+.brand-intro__frame--primary {
+  aspect-ratio: 4 / 5;
+}
+
+.brand-intro__frame--secondary {
+  aspect-ratio: 3 / 4;
+}
+
+.brand-intro__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 3. Featured Collection */
+.featured-section {
+  padding-block: var(--section-pad);
+  background-color: var(--color-white);
+  border-block: 1px solid var(--color-border-light);
+}
+
+.featured-section__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+/* 4. Custom Teamwear Showcase (Dark Editorial Band) */
+.custom-showcase {
+  padding-block: var(--section-pad);
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.custom-showcase__grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.custom-showcase__media-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.custom-showcase__image {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--color-border-dark);
+  background-color: var(--color-ink-elevated);
+}
+
+.custom-showcase__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.custom-showcase__caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-dark);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted-light);
+}
+
+.custom-showcase__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.capability-list {
+  border-top: 1px solid var(--color-border-dark);
+}
+
+.capability-list__item {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 1rem;
+  padding-block: 1.15rem;
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.capability-list__code {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  line-height: 1.1;
+}
+
+.capability-list__title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  margin-bottom: 0.25rem;
+}
+
+.capability-list__detail {
+  font-size: 0.9rem;
+  color: var(--color-muted-light);
+}
+
+.custom-showcase__cta {
+  align-self: flex-start;
+}
+
+/* 5. How It Works (Stepped Architectural Grid) */
+.process-section {
+  padding-block: var(--section-pad);
+  background-color: var(--color-stone);
+}
+
+.process-section__header {
+  margin-bottom: 3rem;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.process-step {
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.process-step__number {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 4vw, 3.75rem);
+  font-weight: 800;
+  line-height: 0.9;
+  color: var(--color-accent);
+}
+
+.process-step__title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+
+.process-step__desc {
+  font-size: 0.95rem;
+  color: #303942;
+  max-width: 34ch;
+}
+
+/* 6. Why Choose Us (Asymmetric Split + Hairline Grid) */
+.pillars-section {
+  padding-block: var(--section-pad);
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  border-top: 1px solid var(--color-border-dark);
+}
+
+.pillars-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.pillars-layout__intro {
+  position: sticky;
+  top: calc(var(--nav-height) + 2rem);
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--color-border-dark);
+  border-left: 1px solid var(--color-border-dark);
+}
+
+.pillar-cell {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-right: 1px solid var(--color-border-dark);
+  border-bottom: 1px solid var(--color-border-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pillar-cell__index {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-accent);
+}
+
+.pillar-cell__title {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.05;
+  color: var(--color-white);
+}
+
+.pillar-cell__desc {
+  font-size: 0.92rem;
+  color: var(--color-muted-light);
+}
+
+/* 7. Final CTA Banner */
+.final-cta {
+  padding-block: clamp(4rem, 7vw, 6rem);
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+.final-cta__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.final-cta__eyebrow {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.final-cta__eyebrow::before {
+  background-color: var(--color-ink);
+}
+
+.final-cta__title {
+  margin-top: 0.6rem;
+  font-size: clamp(2.8rem, 6.2vw, 5.2rem);
+  color: var(--color-white);
+}
+
+.final-cta__button {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  padding: 1.05rem 2rem;
+}
+
+.final-cta__button:hover {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1120px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .hero__spec-card {
+    justify-self: start;
+    max-width: none;
+  }
+
+  .brand-intro__grid,
+  .custom-showcase__grid,
+  .pillars-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pillars-layout__intro {
+    position: static;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .brand-intro__visuals,
+  .featured-grid,
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillars-grid {
+    border-left: 0;
+  }
+
+  .pillar-cell {
+    border-right: 0;
+    padding-inline: 0;
+  }
+}

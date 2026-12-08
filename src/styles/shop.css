@@ -1,0 +1,117 @@
+/* ==========================================================================
+   Shop Collection Page
+   ========================================================================== */
+
+.shop-hero {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  padding-block: clamp(3rem, 5vw, 4.5rem);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.shop-hero__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.shop-hero__count {
+  font-size: 0.84rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted-light);
+}
+
+.shop-controls {
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border-light);
+  padding-block: 1.1rem;
+}
+
+.shop-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.filter-btn {
+  padding: 0.6rem 1.15rem;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sharp);
+  background-color: var(--color-stone);
+  color: var(--color-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.filter-btn:hover {
+  border-color: var(--color-ink);
+}
+
+.filter-btn--active {
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.shop-catalog {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  background-color: var(--color-stone);
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.shop-empty {
+  padding: 3rem;
+  text-align: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+}
+
+.shop-banner {
+  margin-top: 3.5rem;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.shop-banner__title {
+  font-size: clamp(1.8rem, 3.5vw, 2.75rem);
+}
+
+.shop-banner__text {
+  margin-top: 0.4rem;
+  color: var(--color-muted-light);
+  max-width: 52ch;
+}
+
+@media (max-width: 1024px) {
+  .shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+  }
+}

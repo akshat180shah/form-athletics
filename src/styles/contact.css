@@ -1,0 +1,293 @@
+/* ==========================================================================
+   Contact / Custom Order Enquiry Page
+   ========================================================================== */
+
+.contact-hero {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  padding-block: clamp(3rem, 5vw, 4.5rem);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.contact-section {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  background-color: var(--color-stone);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.contact-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-aside__card {
+  padding: 1.5rem;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+}
+
+.contact-aside__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.contact-aside__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-size: 0.92rem;
+  color: #303942;
+}
+
+.contact-aside__note {
+  padding: 1.25rem 1.4rem;
+  background-color: var(--color-ink);
+  color: var(--color-muted-light);
+  font-size: 0.86rem;
+  border-left: 3px solid var(--color-accent);
+}
+
+.contact-aside__note strong {
+  color: var(--color-white);
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+/* Form Container */
+.order-form {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.order-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-field__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+.form-field__required {
+  color: var(--color-accent);
+}
+
+/* Format hints placed above inputs so mobile keyboards/autofill do not cover them */
+.form-field__hint {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.78rem 0.9rem;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sharp);
+  background-color: var(--color-stone);
+  color: var(--color-ink);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.form-control:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0;
+  background-color: var(--color-white);
+}
+
+textarea.form-control {
+  min-height: 115px;
+  resize: vertical;
+}
+
+/* Defer validation error styling until user interaction or submit */
+.form-control:is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--color-error);
+  background-color: var(--color-error-bg);
+}
+
+.form-control:user-valid {
+  border-color: var(--color-success);
+}
+
+.form-field__error {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-error);
+  margin-top: 0.15rem;
+}
+
+/* Multi-select Checkbox Groups */
+.form-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.form-fieldset__legend {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.checkbox-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--color-border-light);
+  background-color: var(--color-stone);
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.checkbox-pill:has(input:checked) {
+  border-color: var(--color-ink);
+  background-color: var(--color-white);
+  font-weight: 600;
+}
+
+.checkbox-pill input[type='checkbox'] {
+  accent-color: var(--color-accent);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.order-form__submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.order-form__disclaimer {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  max-width: 40ch;
+}
+
+/* Confirmation View */
+.order-confirmation {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-ink);
+  padding: clamp(1.75rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.order-confirmation__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  padding: 0.4rem 0.85rem;
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.order-confirmation__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.8vw, 2.9rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.96;
+}
+
+.order-confirmation__summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.25rem;
+  background-color: var(--color-stone);
+  border: 1px solid var(--color-border-light);
+}
+
+.order-confirmation__label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.order-confirmation__value {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  word-break: break-word;
+}
+
+.order-confirmation__notice {
+  padding: 1rem 1.15rem;
+  border-left: 3px solid var(--color-accent);
+  background-color: var(--color-stone);
+  font-size: 0.88rem;
+  color: #2b343d;
+}
+
+@media (max-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .order-form__row,
+  .checkbox-grid,
+  .order-confirmation__summary {
+    grid-template-columns: 1fr;
+  }
+}

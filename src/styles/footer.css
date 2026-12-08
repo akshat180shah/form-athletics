@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Site Footer
+   ========================================================================== */
+
+.site-footer {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  border-top: 1px solid var(--color-border-dark);
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.25fr;
+  gap: 2.5rem;
+  padding-block: clamp(3.5rem, 6vw, 5rem);
+}
+
+.site-footer__brand p {
+  margin-top: 1rem;
+  max-width: 34ch;
+  font-size: 0.92rem;
+  color: var(--color-muted-light);
+}
+
+.site-footer__placeholder-tag {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--color-border-dark);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.site-footer__heading {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 1.1rem;
+}
+
+.site-footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.68rem;
+}
+
+.site-footer__link {
+  font-size: 0.92rem;
+  color: var(--color-muted-light);
+  transition: color var(--transition-fast);
+}
+
+.site-footer__link:hover {
+  color: var(--color-white);
+}
+
+.site-footer__contact-item {
+  font-size: 0.9rem;
+  color: var(--color-muted-light);
+  line-height: 1.5;
+}
+
+.site-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+}
+
+.site-footer__social-pill {
+  padding: 0.42rem 0.8rem;
+  border: 1px solid var(--color-border-dark);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted-light);
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.site-footer__social-pill:hover {
+  border-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.35rem;
+  border-top: 1px solid var(--color-border-dark);
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 1024px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

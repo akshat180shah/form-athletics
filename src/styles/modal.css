@@ -1,0 +1,198 @@
+/* ==========================================================================
+   Product Details Native Modal (<dialog>)
+   ========================================================================== */
+
+.product-dialog {
+  width: min(940px, calc(100vw - 2rem));
+  max-width: none;
+  max-height: min(90dvh, 760px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--color-ink);
+  border-radius: var(--radius-sharp);
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  overflow: auto;
+}
+
+/* Mandatory scroll containment on modal and backdrop */
+.product-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+.product-dialog::backdrop {
+  background-color: rgba(17, 24, 32, 0.78);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.product-dialog__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  min-height: 100%;
+}
+
+.product-dialog__media {
+  position: relative;
+  background-color: var(--color-stone-deep);
+  min-height: 320px;
+}
+
+.product-dialog__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-dialog__content {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  gap: 1.15rem;
+}
+
+.product-dialog__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.product-dialog__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  background-color: var(--color-stone);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sharp);
+  color: var(--color-ink);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.product-dialog__close:hover {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.product-dialog__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.65rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.96;
+}
+
+.product-dialog__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.product-dialog__price {
+  font-size: 1.45rem;
+  color: var(--color-ink);
+}
+
+.product-dialog__lead {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.product-dialog__description {
+  font-size: 0.96rem;
+  color: #2c353f;
+}
+
+.product-dialog__specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  padding: 0.95rem;
+  background-color: var(--color-stone);
+  border: 1px solid var(--color-border-light);
+}
+
+.product-dialog__spec-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.product-dialog__spec-value {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.product-dialog__sizes-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 0.5rem;
+}
+
+.product-dialog__sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.product-dialog__size-chip {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--color-border-light);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: var(--color-white);
+}
+
+.product-dialog__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.product-dialog__highlights li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.88rem;
+  color: #2c353f;
+}
+
+.product-dialog__highlights svg {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.product-dialog__footer {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+@media (max-width: 760px) {
+  .product-dialog__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .product-dialog__media {
+    aspect-ratio: 4 / 3;
+    min-height: 220px;
+  }
+}
